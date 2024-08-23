@@ -19,22 +19,18 @@ Bash
 sudo apt update
 sudo apt install python3 python3-pip
 pip3 install requests dnspython socket csv alive-progress
-Use code [with caution.](https://github.com/faq#coding)
 
-Clone the repository containing the script (assuming it's on Github):
+Clone the repository:
 Bash
-git clone https://github.com/<your-username>/<your-repository>.git
-Use code [with caution.](https://github.com/faq#coding)
+git clone https://github.com/kip2sharkkj/LookForSubDirectories.git
 
 Navigate to the directory containing the script:
 Bash
-cd <your-repository>
-Use code [with caution.](https://github.com/faq#coding)
+cd <LookForSubDirectories>
 
 Run the script:
 Bash
-python3 subdomain_scanner.py -f <path/to/file.txt> -o <output_filename.csv>
-Use code [with caution.](https://github.com/faq#coding)
+python3 subdomain_scanner.py -f <path/to/hosts you want to scan as a txt file>
 
 Windows:
 
@@ -43,12 +39,13 @@ Install Python 3 from the official website (https://www.python.org/downloads/win
 Install the required libraries using pip:
 
 pip install requests dnspython socket csv alive-progress
-Clone the repository containing the script (assuming it's on Github):
-git clone https://github.com/<your-username>/<your-repository>.git
+Clone the repository containing the script:
+git clone https://github.com/kip2sharkkj/LookForSubDirectories.git
 Navigate to the directory containing the script using the command prompt:
-cd <your-repository>
+cd <LookForSubDirectories>
 Run the script:
-python subdomain_scanner.py -f "<path\to\file.txt>" -o "<output_filename.csv>" (**Note the backslashes in the file path**)
+python subdomain_scanner.py -f "<path\to\hosts you want to scan as a txt file>" 
+output file will be Foundsubs csv with date and time of scan in the Results folder where the script is running
 MacOS:
 
 Install Python 3 using Homebrew (https://brew.sh/) or the official website (https://www.python.org/downloads/macos/).
@@ -56,20 +53,18 @@ Install Python 3 using Homebrew (https://brew.sh/) or the official website (http
 Install the required libraries using pip:
 
 pip install requests dnspython socket csv alive-progress
-Clone the repository containing the script (assuming it's on Github):
+Clone the repository:
 Bash
-git clone https://github.com/<your-username>/<your-repository>.git
-Use code [with caution.](https://github.com/faq#coding)
+git clone https://github.com/kip2sharkkj/LookForSubDirectories.git
 
 Navigate to the directory containing the script using the terminal:
 Bash
-cd <your-repository>
-Use code [with caution.](https://github.com/faq#coding)
+cd <LookForSubDirectories>
 
 Run the script:
 Bash
-python3 subdomain_scanner.py -f <path/to/file.txt> -o <output_filename.csv>
-Use code [with caution.](https://github.com/faq#coding)
+python3 subdomain_scanner.py -f <path/to/hosts you want to scan as a txt file> 
+output file will be Foundsubs csv with date and time of scan in the Results folder where the script is running
 
 Explanation of Arguments:
 
